@@ -53,8 +53,6 @@ no esté firmado, no es algo específico de CoachGG.
 
 ---
 
----
-
 ## 🔒 ¿Es seguro? ¿Cuánto cuesta?
 
 - **Es gratis.** Descargar y usar CoachGG no cuesta nada. Hay un plan Pro
