@@ -43,17 +43,34 @@ no esté firmado, no es algo específico de CoachGG.
 
 ¡Listo! Solo lo vas a tener que hacer la primera vez.
 
-![Aviso de Windows - paso 1](docs/smartscreen-1.png)
-![Aviso de Windows - paso 2](docs/smartscreen-2.png)
+> 📸 La pantalla que verás dice exactamente: **"Windows protegió tu PC"**
+> con un botón pequeño **"Más información"**. Al hacerle click aparece
+> abajo el botón **"Ejecutar de todas formas"**. Esos son los dos únicos
+> clicks que necesitas.
 
 > Si quieres estar 100% seguro, puedes escanear el archivo en
 > [VirusTotal](https://www.virustotal.com) antes de abrirlo.
 
 ---
 
+---
+
+## 🔒 ¿Es seguro? ¿Cuánto cuesta?
+
+- **Es gratis.** Descargar y usar CoachGG no cuesta nada. Hay un plan Pro
+  opcional con más análisis, pero la app funciona gratis sin pagar nada.
+- **Nunca te pedimos tu contraseña de Riot/League of Legends.** CoachGG
+  solo lee estadísticas públicas de tus partidas (las mismas que ve
+  cualquiera en op.gg) usando la herramienta oficial que Riot ofrece para
+  eso. No puede entrar a tu cuenta, cambiarla ni verla.
+
+---
+
 ## 💻 Requisitos
 
 - **Windows 10 u 11**
+- *(¿Mac o Linux? La app de escritorio es solo para Windows, pero puedes
+  usar todo lo demás desde el navegador en **https://coachgg.up.railway.app**)*
 - Tener instalado el **cliente de League of Legends**
 - Una cuenta de CoachGG (te registras gratis dentro de la app o en la web)
 
